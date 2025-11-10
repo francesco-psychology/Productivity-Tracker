@@ -1,0 +1,5 @@
+{
+  "name": "Pomodoro Focus Tracker",
+  "description": "A Pomodoro application to track your focus sessions with a powerful tagging system. Log your daily and monthly progress, organize sessions with nested tags, and add notes to your work.",
+  "requestFramePermissions": []
+}
